@@ -1,0 +1,174 @@
+{
+  "events": [
+    {
+      "id": "9",
+      "title": "Lễ Hội Ánh Sáng Hội An",
+      "category": "Lễ hội",
+      "description": "Immerse yourself in the magical night of lanterns along the ancient streets of Hội An.",
+      "image": "assets/images/anh1.jpg",
+      "price": 120000,
+      "reviews": [
+        {
+          "id": 1,
+          "email": "kiettt.ce190871@gmail.com",
+          "rating": 5,
+          "comment": "ádsad",
+          "date": "2025-11-10T04:02:54.676Z"
+        },
+        {
+          "id": 2,
+          "email": "cawjeh@imail.edu.vn",
+          "rating": 5,
+          "comment": "sdasd",
+          "date": "2025-11-10T04:04:01.216Z"
+        },
+        {
+          "id": 3,
+          "nameuser": "name",
+          "email": "kiettran20082005@gmail.com",
+          "rating": 4,
+          "comment": "q123132",
+          "date": "2025-11-10T04:07:33.408Z"
+        },
+        {
+          "id": 4,
+          "nameuser": "kiet",
+          "email": "kiettran20082005@gmail.com",
+          "rating": 5,
+          "comment": "adsbasdsad",
+          "date": "2025-11-10T04:09:57.174Z"
+        },
+        {
+          "id": 5,
+          "nameuser": "name",
+          "email": "kiettt.ce190871@gmail.com",
+          "rating": 5,
+          "comment": "haha",
+          "date": "2025-11-12T15:12:48.095Z"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Hòa Nhạc Giao Hưởng Mùa Thu",
+      "category": "Âm nhạc",
+      "description": "A mesmerizing night with classical symphonies performed by the National Orchestra.",
+      "image": "assets/images/anh1.jpg",
+      "price": 250000
+    },
+    {
+      "id": "11",
+      "title": "Workshop Nhiếp Ảnh Đường Phố",
+      "category": "Workshop",
+      "description": "Learn the art of street photography with professional photographers in Hà Nội.",
+      "image": "https://picsum.photos/1280/720?random=6",
+      "price": 90000,
+      "reviews": [
+        {
+          "id": 1,
+          "email": "nghiath.ce191115@gmail.com",
+          "rating": 4,
+          "comment": "Test",
+          "date": "2025-11-10T02:40:47.038Z"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Triển Lãm Công Nghệ Tương Lai 2025",
+      "category": "Triển lãm",
+      "description": "Discover the latest innovations in AI, robotics, and smart devices shaping the future.",
+      "image": "https://picsum.photos/1280/720?random=5",
+      "price": 200000
+    },
+    {
+      "id": "13",
+      "title": "Liên Hoan Phim Việt Nam",
+      "category": "Phim ảnh",
+      "description": "Celebrate the best of Vietnamese cinema with screenings, talks, and red carpet events.",
+      "image": "https://picsum.photos/1280/720?random=4",
+      "price": 180000
+    },
+    {
+      "id": "14",
+      "title": "Giải Chạy Vì Môi Trường",
+      "category": "Thể thao",
+      "description": "Join thousands in a charity run to promote sustainability and green living.",
+      "image": "https://picsum.photos/1280/720?random=3",
+      "price": 80000
+    },
+    {
+      "id": "15",
+      "title": "Giải Cầu Lông",
+      "category": "Thể thao",
+      "description": "Join thousands in a charity run to promote sustainability and green living.",
+      "image": "https://picsum.photos/1280/720?random=1",
+      "price": 80000
+    },
+    {
+      "id": "16",
+      "title": "Giải Chạy Vì FPT",
+      "category": "Thể thao",
+      "description": "Join thousands in a charity run to promote sustainability and green living.",
+      "image": "https://picsum.photos/1280/720?random=2",
+      "price": 99000
+    }
+  ],
+  "messages": [
+    {
+      "id": "3",
+      "name": "kiệt",
+      "email": "kiettt.ce190871@gmail.com",
+      "phone": "0333099841",
+      "content": "ads",
+      "status": "read"
+    },
+    {
+      "id": "4",
+      "name": "trần tuấn kiệt",
+      "email": "kiettt.ce190871@gmail.com",
+      "phone": "0333099841",
+      "content": "1234",
+      "status": "unread"
+    }
+  ],
+  "adminmessages": [
+    {
+      "id": "2",
+      "receiverName": "kiệt",
+      "receiverEmail": "kiettran20082005@gmail.com",
+      "receiverPhone": "",
+      "content": "hello",
+      "originalMessageId": "1",
+      "status": "unread",
+      "createdAt": "2025-11-09T17:57:40.801Z"
+    },
+    {
+      "id": "3",
+      "receiverName": "trần tuấn kiệt",
+      "receiverEmail": "kiettt.ce190871@gmail.com",
+      "receiverPhone": "0333099841",
+      "content": "bạn có buồn ngủ không",
+      "originalMessageId": "4",
+      "status": "unread",
+      "createdAt": "2025-11-09T18:09:59.599Z"
+    },
+    {
+      "id": "7",
+      "receiverName": "kiệt",
+      "receiverEmail": "kiettt.ce190871@gmail.com",
+      "receiverPhone": "",
+      "content": "ghbgbh",
+      "originalMessageId": "3",
+      "status": "unread",
+      "createdAt": "2025-11-10T03:13:57.759Z"
+    }
+  ],
+  "admins": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "123456"
+    }
+  ]
+}
